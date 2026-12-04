@@ -1,0 +1,42 @@
+{
+  "id": "20261023-gecrawld-of-gevonden-niet-geindexeerd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Pagina-indexering: Gecrawld of Gevonden, maar niet geïndexeerd",
+  "matrix": [
+    "1.5.1",
+    "1.5.3"
+  ],
+  "cel": "alle",
+  "titel": "2.240 URL's niet geïndexeerd: allemaal opnieuw indienen?",
+  "intro": "In het rapport Pagina-indexering van een klant met een grote blog staan 340 URL's met de status 'Gecrawld - momenteel niet geïndexeerd' en 1.900 met 'Gevonden - momenteel niet geïndexeerd'. De klant wil alle 2.240 URL's één voor één opnieuw indienen via de URL-inspectie.",
+  "opdracht": {
+    "soort": "zoek-op",
+    "vraag": "Zoek in de Search Console Help op wat beide statussen betekenen. Leg uit wat het verschil is, of opnieuw indienen zin heeft, en waar je bij de groep van 1.900 als eerste naar kijkt.",
+    "minTekens": 120,
+    "hint": "Zoek de helppagina over het rapport Pagina-indexering en lees de redenen waarom pagina's niet zijn geïndexeerd."
+  },
+  "modelantwoord": "**De kern:** bij Gevonden heeft Google de pagina nog niet bezocht, bij Gecrawld wel, maar hem niet opgenomen. Opnieuw indienen helpt bij geen van beide. Bij de 1.900 kijk je eerst naar de server en naar welke soort URL's het zijn.\n\n**Gecrawld - momenteel niet geïndexeerd:** Google heeft de pagina bezocht, maar (nog) niet geïndexeerd. Volgens Google kan dat later alsnog gebeuren, en hoef je de URL niet opnieuw in te dienen. Vaak vindt Google zulke pagina's niet waardevol of uniek genoeg.\n\n**Gevonden - momenteel niet geïndexeerd:** Google kent de URL, maar heeft het crawlen uitgesteld, meestal omdat het verwachtte dat de site het niet aankon. De laatste crawldatum is daarom leeg.\n\nVeelgemaakte fout: denken dat opnieuw indienen helpt. Google kent de URL's al; het probleem zit in de server of in de waarde van de pagina's. De URL-inspectie is ook bedoeld voor losse URL's, niet voor duizenden.",
+  "kort": "Vergelijk het met een keurmeester op een markt. Bij Gevonden staat jouw kraam op zijn lijst, maar het is te druk om langs te komen. Bij Gecrawld kwam hij wel langs, maar vond hij niets bijzonders. Je naam nog eens op de lijst zetten helpt in geen van beide gevallen. Je maakt het hem makkelijker of je kraam beter.",
+  "begrippen": [
+    { "term": "Crawlen", "uitleg": "Google bezoekt een pagina en leest wat erop staat." },
+    { "term": "Indexeren", "uitleg": "Google slaat de pagina op, zodat hij in de zoekresultaten kan verschijnen." },
+    { "term": "URL-inspectie", "uitleg": "de tool in Search Console waarmee je één URL bekijkt en kunt vragen om hem opnieuw te crawlen." },
+    { "term": "Crawlstatistieken", "uitleg": "het rapport in Search Console dat laat zien hoe vaak Google je site bezoekt en hoe snel de server antwoordt." }
+  ],
+  "uitleg": "De twee statussen lijken op elkaar, maar zitten in een andere fase van het proces.\n\n- **Gevonden** = ontdekt, nog niet bezocht. Google heeft de URL ergens gezien (in een link of sitemap), maar het crawlen uitgesteld. Google noemt als gebruikelijke reden dat crawlen de site zou overbelasten. Bij grote aantallen kijk je dus naar serversnelheid en naar hoeveel overbodige URL's de site Google aanbiedt.\n- **Gecrawld** = bezocht, niet opgenomen. Hier speelt crawlcapaciteit geen rol. Google heeft de pagina gezien en voorlopig besloten hem niet te indexeren. Dunne, verouderde of erg op elkaar lijkende pagina's eindigen vaak hier.\n\nVoor beide geldt: dit zijn geen fouten die je kunt 'repareren' met een knop. Opnieuw indienen verandert niets aan de reden. Je verbetert de situatie door:\n- minder overbodige URL's te laten crawlen;\n- belangrijke pagina's beter intern te linken;\n- zwakke pagina's te verbeteren, samen te voegen of te verwijderen;\n- de server sneller en stabieler te maken.\n\nKijk ook altijd of de URL's in de lijst er echt toe doen. Een paar honderd niet-geïndexeerde tagpagina's is geen probleem.",
+  "kernpunt": "Staan er veel URL's op 'niet geïndexeerd', vraag dan eerst of je die pagina's wel in Google wilt, voordat je iets indient.",
+  "toepassing": "Open vandaag bij één klant het rapport Pagina-indexering, klik op 'Gevonden - momenteel niet geïndexeerd' en bekijk de eerste twintig voorbeelden. Noteer welke paginatypen erbij zitten (artikel, tag, parameter).",
+  "herzien": "2026-11-30",
+  "wijziging": "Modelantwoord eenvoudiger gemaakt en uitleg in de vaste opbouw gezet.",
+  "bron": {
+    "titel": "Page indexing report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/7440203"
+  },
+  "video": {
+    "titel": "[Solved] Discovered / Crawled - Currently Not Indexed Issue in Google Search Console",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=S5hcOZmslBw"
+  }
+}

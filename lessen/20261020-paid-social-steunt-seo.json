@@ -1,0 +1,35 @@
+{
+  "id": "20261020-paid-social-steunt-seo",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Hoe paid social SEO kan ondersteunen",
+  "matrix": [
+    "9.1.2"
+  ],
+  "cel": "alle",
+  "titel": "Koop je met Meta-ads betere rankings in Google?",
+  "intro": "Een klant wil 'iets met social ads doen voor de SEO'. Zijn verwachting: hoe meer likes en shares, hoe hoger hij in Google komt.",
+  "opdracht": {
+    "soort": "open",
+    "vraag": "Leg de klant in een paar zinnen uit hoe paid social zijn SEO wél kan ondersteunen. Noem minstens twee concrete manieren en zeg eerlijk wat het níét doet.",
+    "minTekens": 120,
+    "hint": "Denk aan wie de content te zien krijgt, en wat die mensen daarna kunnen doen."
+  },
+  "modelantwoord": "**De kern:** met ads koop je geen hogere plek in Google. Ze helpen wel via een omweg: goede content komt sneller bij mensen die erover schrijven of ernaar linken, en meer mensen leren je merk kennen.\n\nWaarom: Google schrijft zelf dat promotie zorgt voor snellere ontdekking, door geïnteresseerden en door zoekmachines. En Google vindt de meeste nieuwe pagina's via links. Een like of share is zelf geen link naar je site.\n\nVeelgemaakte fouten:\n- beloven dat meer likes direct hogere posities geven;\n- bereik kopen voor zwakke content: wat niemand wil delen of linken, levert ook met budget niets op voor SEO.",
+  "kort": "Vergelijk het met flyers uitdelen voor een nieuwe bakkerij. De flyer zet je niet hoger in de gemeentegids. Maar wie hem leest en het brood lekker vindt, vertelt het door. Misschien schrijft de lokale krant erover. Zo werkt paid social voor SEO: het brengt mensen bij goede content, en pas wat zij daarna doen, telt mee voor Google.",
+  "begrippen": [
+    { "term": "Paid social", "uitleg": "betaalde advertenties op sociale media, zoals Facebook, Instagram of LinkedIn." },
+    { "term": "Ad set", "uitleg": "het niveau in Meta Ads Manager waar je de doelgroep, het budget en de planning van een campagne instelt." },
+    { "term": "Linkwaardige content", "uitleg": "content die zo nuttig of nieuw is dat andere sites er uit zichzelf naar willen linken, zoals een onderzoek of een tool." }
+  ],
+  "uitleg": "**Wat Google zegt**\nIn de SEO Starter Guide noemt Google promotie via social media en advertenties als manier om nieuwe content sneller ontdekt te krijgen. Nieuwe pagina's vindt Google vooral via links.\n\n**Waar paid social kan helpen**\n- **Gericht bereik:** een ad set op journalisten, vakgenoten of een niche bereikt meer mensen dan een organische post.\n- **Links en vermeldingen:** het effect dat je zoekt, is wat lezers daarna doen, niet de klik op de ad.\n- **Merkbekendheid:** wie je merk kent, klikt eerder op je resultaat of zoekt op je merknaam.\n- **Koppen testen:** de winnende invalshoek uit een ad geeft ideeën voor titles en intro's.\n\n**Waar het niet helpt**\nDunne content oppompen met betaald bereik. Paid social versterkt wat al goed is.",
+  "kernpunt": "Zet paid social in voor content die links kan verdienen, niet als knop voor hogere posities.",
+  "toepassing": "Kies vandaag bij één klant het sterkste stuk content (onderzoek, tool of gids). Schrijf in twee zinnen op welke doelgroep het via een kleine Meta-campagne zou moeten zien.",
+  "herzien": "2026-12-01",
+  "wijziging": "Uitleg in de vaste opbouw gezet.",
+  "bron": {
+    "titel": "Search Engine Optimization (SEO) Starter Guide",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  }
+}
