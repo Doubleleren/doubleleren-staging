@@ -1,0 +1,34 @@
+{
+  "id": "20261104-novelty-effect-ab-test",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "CRO",
+  "onderwerp": "Nieuwigheidseffect (novelty effect) in A/B-tests",
+  "matrix": ["7.2.2", "7.2.1"],
+  "cel": "ecom",
+  "titel": "+25%, +19%, +12%, +8%, +6%: uitrollen na vijf dagen?",
+  "intro": "Een webshop test een nieuw ontwerp voor de productpagina. Na vijf dagen staat de variant op +14% add-to-cart, en de testtool noemt dat significant. Per dag was het verschil: +25%, +19%, +12%, +8% en +6%. Zo'n 70% van de bezoekers komt vaker terug. De klant wil vandaag stoppen en het nieuwe ontwerp uitrollen.",
+  "opdracht": {
+    "soort": "open",
+    "vraag": "Wat adviseer je de klant, en waarom? Noem ook wat je in de data wilt bekijken voordat je beslist.",
+    "minTekens": 120,
+    "hint": "Kijk naar het verloop per dag, en bedenk voor welke bezoekers het ontwerp echt 'nieuw' is."
+  },
+  "modelantwoord": "**De kern:** nog niet uitrollen. Het effect zakt elke dag, dus vaste bezoekers klikken waarschijnlijk vooral uit nieuwsgierigheid. Laat de test langer lopen en vergelijk nieuwe met terugkerende bezoekers.\n\nWaarom:\n- Een effect dat elke dag kleiner wordt, past bij een **nieuwigheidseffect**: mensen proberen iets nieuws uit, en dat slijt.\n- Vijf dagen is minder dan een volle week. Werkdagen en weekend kunnen anders uitpakken.\n- Stop niet alleen omdat de tool 'significant' zegt: volgens Microsoft geven de cijfers van één dag te veel zekerheid over de dag erna.\n\nWat je bekijkt:\n- Het effect per dag over minstens twee volle weken: zakt het verder of wordt het stabiel?\n- Nieuwe tegenover terugkerende bezoekers. Voor nieuwe bezoekers is er geen 'oud' ontwerp, dus daar speelt nieuwigheid minder.\n- Niet alleen add-to-cart, maar ook aankopen en omzet.",
+  "kort": "Een kind speelt de eerste dagen eindeloos met nieuw speelgoed, en een week later ligt het in de hoek. Dat zegt iets over nieuwigheid, niet over hoe goed het speelgoed is. Vaste bezoekers reageren op een nieuw ontwerp net zo: eerst klikken ze uit nieuwsgierigheid, daarna zakt dat weg. Wat overblijft als het nieuwe eraf is, is het echte effect.",
+  "begrippen": [
+    { "term": "A/B-test", "uitleg": "een test waarin de ene helft van de bezoekers versie A ziet en de andere helft versie B, zodat je het verschil kunt meten." },
+    { "term": "Add-to-cart", "uitleg": "het aandeel bezoekers dat een product in het winkelmandje legt." },
+    { "term": "Significant", "uitleg": "de testtool vindt het verschil waarschijnlijk geen toeval. Dat zegt niets over of het effect blijft." },
+    { "term": "Nieuwigheidseffect (novelty effect)", "uitleg": "bezoekers reageren extra op iets alleen omdat het nieuw is. Dat effect slijt na een tijdje." }
+  ],
+  "uitleg": "Bij een A/B-test kan het effect in de loop van de tijd veranderen. Microsoft noemt in zijn onderzoek naar online experimenten twee **leereffecten**:\n- **Nieuwigheidseffect (novelty):** bezoekers gebruiken iets nieuws uit nieuwsgierigheid. Het lijkt een succes, maar de winst slijt.\n- **Gewenningseffect (primacy):** bezoekers moeten wennen aan iets nieuws. Eerst lijkt het slechter, later trekt het bij.\n\nHoe je het herkent:\n- **Zet het effect per dag in een grafiek.** Een duidelijke trend omhoog of omlaag kan op een leereffect wijzen, al noemt Microsoft ook andere oorzaken.\n- **Splits naar nieuwe en terugkerende bezoekers (eigen advies).** Een groot verschil tussen die groepen kan een extra signaal zijn.\n\nWat je doet:\n- Laat een test minstens een volle week lopen, en bij veel terugkerende bezoekers liever langer.\n- Leg looptijd en steekproef vooraf vast.\n- Twijfel je na uitrol, meet dan door met een kleine controlegroep die het oude ontwerp houdt.",
+  "kernpunt": "Zakt een testeffect dag na dag, beslis dan pas als de lijn vlak is.",
+  "toepassing": "Open vandaag de lopende A/B-test van een klant en zet het effect per dag onder elkaar. Zie je een dalende lijn, zet dan een notitie bij de test.",
+  "herzien": "2026-12-22",
+  "wijziging": "Uitleg in de vaste opbouw gezet.",
+  "bron": {
+    "titel": "External Validity of Online Experiments: Can We Predict the Future? - Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/articles/external-validity-of-online-experiments-can-we-predict-the-future/"
+  }
+}
